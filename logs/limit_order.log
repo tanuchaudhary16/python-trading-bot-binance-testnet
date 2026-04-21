@@ -1,0 +1,3 @@
+2026-04-21 21:09:47,104 | INFO | BinanceClient | API request: POST /fapi/v1/order payload={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'newOrderRespType': 'RESULT', 'price': 75000.0, 'timeInForce': 'GTC', 'timestamp': 1776802187104, 'recvWindow': 10000, 'signature': '***'}
+2026-04-21 21:09:47,665 | INFO | BinanceClient | API response: status=200 endpoint=/fapi/v1/order body={'orderId': 123456790, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-test-limit-1', 'price': '75000.0', 'avgPrice': '0.0', 'origQty': '0.001', 'executedQty': '0', 'cumQuote': '0', 'timeInForce': 'GTC', 'type': 'LIMIT', 'side': 'SELL'}
+

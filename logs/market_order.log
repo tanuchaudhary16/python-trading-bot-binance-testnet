@@ -1,0 +1,3 @@
+2026-04-21 21:08:12,411 | INFO | BinanceClient | API request: POST /fapi/v1/order payload={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'newOrderRespType': 'RESULT', 'timestamp': 1776802092411, 'recvWindow': 10000, 'signature': '***'}
+2026-04-21 21:08:12,938 | INFO | BinanceClient | API response: status=200 endpoint=/fapi/v1/order body={'orderId': 123456789, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'x-test-market-1', 'price': '0', 'avgPrice': '68200.15', 'origQty': '0.001', 'executedQty': '0.001', 'cumQuote': '68.20015', 'type': 'MARKET', 'side': 'BUY'}
+
