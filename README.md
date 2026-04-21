@@ -99,3 +99,16 @@ Sample logs are included:
 
 When you run your own orders, these files will be updated with live request/response entries.
 
+## Sample Output
+
+Example MARKET order output:
+
+- Order ID: XXXXX
+- Status: FILLED
+- Executed Quantity: 0.001
+- Average Price: XXXXX
+
+Example LIMIT order output:
+
+- Order ID: XXXXX
+- Status: NEW / FILLED
